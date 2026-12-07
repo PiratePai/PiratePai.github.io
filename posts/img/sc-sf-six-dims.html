@@ -13,13 +13,16 @@
   <main>
     <p class="site-name" lang="en">Pai's Blog</p>
     <h1>邀请访问</h1>
+    <p id="invite-help">请向邀请人获取邀请码。</p>
     <form id="invite-form" method="post">
       <label for="invite-code">邀请码</label>
       <div class="controls">
-        <input id="invite-code" type="password" required maxlength="256" autocomplete="off" spellcheck="false">
+        <input id="invite-code" type="password" required maxlength="256"
+               autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false"
+               aria-describedby="invite-help invite-status">
         <button type="submit" disabled>解锁</button>
       </div>
-      <p id="invite-status" role="status"></p>
+      <p id="invite-status" role="status" aria-live="polite" aria-atomic="true"></p>
     </form>
     <noscript>请启用 JavaScript 后重新打开本页。</noscript>
   </main>
